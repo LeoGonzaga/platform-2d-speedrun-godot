@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://buftiirn3k0mt"]
+
+[ext_resource type="Script" uid="uid://cl6s2m12vljn3" path="res://scripts/kill.gd" id="1_kulms"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kulms"]
+
+[node name="Area2D" type="Area2D"]
+scale = Vector2(1, 5.039999)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(11.879999, 0.111110985)
+shape = SubResource("RectangleShape2D_kulms")
+script = ExtResource("1_kulms")
+
+[connection signal="body_entered" from="." to="CollisionShape2D" method="_on_area_2d_body_entered"]

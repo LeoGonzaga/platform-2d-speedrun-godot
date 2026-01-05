@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://b1fw5yh621npp"]
+
+[ext_resource type="Texture2D" uid="uid://di0i3mk4q0c2o" path="res://assets/11-Door/Closiong (46x56).png" id="1_ukw5w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ukw5w"]
+size = Vector2(134, 15)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_ukw5w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -17.5)
+shape = SubResource("RectangleShape2D_ukw5w")
